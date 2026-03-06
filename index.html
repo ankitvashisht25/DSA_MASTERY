@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30-Day DSA Mastery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <div>
+                    <h1 class="logo-title">DSA Mastery</h1>
+                    <p class="logo-sub">30-Day Battle Plan</p>
+                </div>
+            </div>
+            <button class="sidebar-close" id="sidebar-close" aria-label="Close sidebar">✕</button>
+        </div>
+
+        <!-- Search -->
+        <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input type="text" id="search-input" placeholder="Search topics, algorithms..." autocomplete="off">
+            <kbd class="search-kbd">/</kbd>
+        </div>
+
+        <!-- Progress -->
+        <div class="progress-section">
+            <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="progress-bar"></div>
+            </div>
+            <span class="progress-text" id="progress-text">0 / 30 completed</span>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="nav" id="nav">
+            <!-- Populated by JS -->
+        </nav>
+
+        <!-- Theme Toggle -->
+        <div class="sidebar-footer">
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                <span id="theme-label">Dark Mode</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Overlay for mobile -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Main Content -->
+    <main class="main" id="main">
+        <!-- Top bar -->
+        <header class="topbar">
+            <button class="hamburger" id="hamburger" aria-label="Open sidebar">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="topbar-info" id="topbar-info">
+                <!-- Populated by JS -->
+            </div>
+            <div class="topbar-actions">
+                <button class="btn-icon" id="btn-prev" aria-label="Previous day" title="Previous Day">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <button class="btn-icon" id="btn-next" aria-label="Next day" title="Next Day">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+                </button>
+                <button class="btn-complete" id="btn-complete">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+                    <span>Mark Complete</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Landing page -->
+        <section class="landing" id="landing">
+            <div class="landing-hero">
+                <div class="landing-badge">30-DAY BATTLE PLAN</div>
+                <h1 class="landing-title">Data Structures &<br>Algorithms</h1>
+                <p class="landing-desc">Theory, memory tricks, thinking frameworks, and Java code — your all-in-one DSA mastery guide.</p>
+                <div class="landing-stats" id="landing-stats">
+                    <!-- Populated by JS with real data -->
+                </div>
+                <div class="landing-actions">
+                    <button class="btn-start" id="btn-start">Start Day 1 →</button>
+                    <span class="landing-hint">Press <kbd>←</kbd> <kbd>→</kbd> to navigate, <kbd>/</kbd> to search</span>
+                </div>
+            </div>
+            <div class="landing-grid" id="landing-grid">
+                <!-- Day cards populated by JS -->
+            </div>
+        </section>
+
+        <!-- Content -->
+        <article class="content" id="content">
+            <!-- Day metadata bar -->
+            <div class="day-meta" id="day-meta"></div>
+            <div class="content-inner" id="content-inner">
+                <!-- Populated by JS -->
+            </div>
+            <!-- Bottom navigation -->
+            <div class="bottom-nav" id="bottom-nav"></div>
+        </article>
+
+        <!-- Table of Contents (right side) -->
+        <aside class="toc" id="toc">
+            <h3 class="toc-title">On This Page</h3>
+            <ul class="toc-list" id="toc-list">
+                <!-- Populated by JS -->
+            </ul>
+        </aside>
+    </main>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="search-modal">
+        <div class="search-modal-content">
+            <div class="search-modal-header">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                <input type="text" id="search-modal-input" placeholder="Search across all days...">
+                <kbd>ESC</kbd>
+            </div>
+            <div class="search-modal-results" id="search-modal-results"></div>
+        </div>
+    </div>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.0/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked-highlight/2.1.1/index.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/java.min.js"></script>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
